@@ -35,8 +35,8 @@
 |eventvalue|N/A|N/A|
 |ip|The visitor's IP address. Deprecated due to IP being PII.|N/A|
 |linkid|UUID of the visited link.|13591d85-bd99-469a-812d-4088d6320a91|
-|DEPRECATED:~~linkisrc~~|~~For links associated with a track, the ISRC of the track.~~ Replaced with _linkscanningsource_|~~USBSR0930647~~|
-|DEPRECATED:~~linkupc~~ |~~For links associated with an album, the UPC of the album.~~ Replaced with _linkscanningsource_|~~884483917087~~|
+|~~linkisrc~~ [Deprecated]|~~For links associated with a track, the ISRC of the track.~~ Replaced with _linkscanningsource_|~~USBSR0930647~~|
+|~~linkupc~~ [Deprecated]|~~For links associated with an album, the UPC of the album.~~ Replaced with _linkscanningsource_|~~884483917087~~|
 |linkurl|The URL of the link.|artist.lnk.to/album|
 |newsession|Indicates whether this pageview is the first pageview of the session (matching the actual visitortoken).|true, false|
 |os|The visitor's operating system.|iOS, Android, Windows 10, Windows 7|
@@ -48,5 +48,5 @@
 |useragent|The visitor's full useragent. Deprecated because it may represent PII and most use cases can be solved with other fields.|N/A|
 |visitortoken|Unique visitor token to identify and correlate visitor actions. Has a 10 minute lifetime.|70289507v161c9c3c759e2e534859b73|
 |visitoruid|Unique visitor token to identify and correlate visitor actions. Based on a cookie with 6 months lifespan. Note: this is PII.|5b303fgcda39e8.46766248|
-|linkscanningstype| The source used when creating the link. |URL |
+|linkscanningstype| The type of source used when creating the link. |URL |
 |linkscanningsource| Depending on _linkscanningtype_, a URL,ISRC,UPC or bandsintown reference |https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC?si=bdn7MR-zS7K3w-LdKiZR2g | 
