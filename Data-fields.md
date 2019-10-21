@@ -36,7 +36,7 @@
 |ip|The visitor's IP address. Deprecated due to IP being PII.|N/A|
 |linkid|UUID of the visited link.|13591d85-bd99-469a-812d-4088d6320a91|
 |DEPRECATED:~~linkisrc~~|~~For links associated with a track, the ISRC of the track.~~ Replaced with _linkscanningsource_|~~USBSR0930647~~|
-|DEPRECATED:~~linkupc~~ Replaced with _linkscanningsource_|~~For links associated with an album, the UPC of the album.~~|~~884483917087~~|
+|DEPRECATED:~~linkupc~~ |~~For links associated with an album, the UPC of the album.~~ Replaced with _linkscanningsource_|~~884483917087~~|
 |linkurl|The URL of the link.|artist.lnk.to/album|
 |newsession|Indicates whether this pageview is the first pageview of the session (matching the actual visitortoken).|true, false|
 |os|The visitor's operating system.|iOS, Android, Windows 10, Windows 7|
