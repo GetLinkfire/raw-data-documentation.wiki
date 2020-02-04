@@ -1,9 +1,16 @@
-|Metric|Description|Calculation approach|
+|Metric|Description|Aggregation type|Condition|
+|---|---|---|---|
+|Visits|Number of visits to landing pages or redirects on links. Scrapers and bots etc. are excluded. Repeated visits are included.|Count of rows|where type='pageview'|
+|Sessions|Visitor activity in a 10-minute window where repeated activity is excluded.|Count of rows|where type='pageview' and newsession='true'|
+|Click-throughs|Click-throughs to services and other destinations. This includes repeated click-throughs if a visitor clicks through more than once in a session.|Count of rows|where type='event' and eventcategory='service'|
+|Streams|Tracked streams from services that provide attribution data to Linkfire. The raw dataset does not included Apple Music streams.|Count of rows|where type='conversion' and ((convsource = 'Pandora' and convtype = 'played') OR ((convsource in ('anghami', 'boomplaymusic') and convaction = 'Play'))|
+|Items sold|Tracked sales from sources that provide attribution data to Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic')|
+|Earnings|The value of the items sold.|Sum of 'Convvalue'|_Same as Items sold_|
+|Items with commission|Tracked sales with commission from sources that provide attribution data to Linkfire. Excluding transactions tracked using affiliate token owned by Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic') and convtoken !='1l3vpUI' and convvalue != 0|
+|Commission|The value of the items with commission.|Sum of 'Convvaluesecond'|_Same as Items with commission_|
+
+|Calculated metric|Description|Calculation approach|
 |---|---|---|
-|Visits|Non-unique pageviews excluding scrapers, bots etc. Repeated hits are counted.|Count of rows where type='pageview'|
-|Sessions|Activity in a 10-minute window in which repeated pageviews are counted as unique.|Count of rows where type='pageview' and newsession='true'|
-|Engagements|Total non-unique engagements, including repeated engagements.|Count of rows where type='event'|
-|Click-throughs|Total non-unique click-throughs, including repeated click-throughs.|Count of rows where type='event' and eventcategory='service'|
-|Click-through rate|Percentage of click-throughs against the number of visitors. Click-through rate includes content links.|Click-throughs / visits * 100|
-|Conversions|Tracked sales and streams from sources that provide attribution data to Linkfire|Count of rows where type='conversion' and convtoken !='1l3vpUI'|
-|Streams|Tracked streaming events from streaming services that provide attribution data to Linkfire|Count of rows where type='conversion' and convcategory='stream'|
+|Click-through rate|Percentage of click-throughs against the number of visits. Click-through rate includes redirects on content links.|Click-throughs / visits * 100|
+|Streams per click-through|Ratio of streams against the number of click-throughs.|Streams / Click-throughs|
+|Items sold per click-through|Ratio of items sold against the number of click-throughs.|Items sold / Click-throughs|
