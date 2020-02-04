@@ -3,7 +3,7 @@
 |Visits|Number of visits to landing pages or redirects on links. Scrapers and bots etc. are excluded. Repeated visits are included.|Count of rows|where type='pageview'|
 |Sessions|Visitor activity in a 10-minute window where repeated activity is excluded.|Count of rows|where type='pageview' and newsession='true'|
 |Click-throughs|Click-throughs to services and other destinations. This includes repeated click-throughs if a visitor clicks through more than once in a session.|Count of rows|where type='event' and eventcategory='service'|
-|Streams|Tracked streams from services that provide attribution data to Linkfire. The raw dataset does not included Apple Music streams.|Count of rows|where type='conversion' and ((convsource = 'Pandora' and convtype = 'played') OR ((convsource in ('anghami', 'boomplaymusic') and convaction = 'Play'))|
+|Streams|Tracked streams from services that provide attribution data to Linkfire. The raw dataset does not included Apple Music streams.|Count of rows|where type='conversion' and ((convsource='Pandora' and convtype='played') OR ((convsource in ('anghami', 'boomplaymusic') and convaction='Play'))|
 |Items sold|Tracked sales from sources that provide attribution data to Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic')|
 |Earnings|The value of the items sold.|Sum of 'Convvalue'|_Same as Items sold_|
 |Items with commission|Tracked sales with commission from sources that provide attribution data to Linkfire. Excluding transactions tracked using affiliate token owned by Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic') and convtoken !='1l3vpUI' and convvalue != 0|
