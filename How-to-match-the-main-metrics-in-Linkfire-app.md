@@ -6,7 +6,7 @@
 |Streams|Tracked streams from services that provide attribution data to Linkfire. The raw dataset does not included Apple Music streams.|Count of rows|where type='conversion' and ((convsource='Pandora' and convtype='played') OR ((convsource in ('anghami', 'boomplaymusic') and convaction='Play'))|
 |Items sold|Tracked sales from sources that provide attribution data to Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic')|
 |Earnings|The value of the items sold.|Sum of 'Convvalue'|_Same as Items sold_|
-|Items with commission|Tracked sales with commission from sources that provide attribution data to Linkfire. Excluding transactions tracked using affiliate token owned by Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic') and convtoken not in (1l3vpUI, 1000lsEM,361433, 316451) and convvalue != 0|
+|Items with commission|Tracked sales with commission from sources that provide attribution data to Linkfire. Excluding transactions tracked using affiliate token owned by Linkfire.|Count of rows|where type='conversion' and convsource not in ('Pandora', 'anghami', 'boomplaymusic') and convtoken not in ('1l3vpUI', '1000lsEM','361433', '316451') and convvalue != 0|
 |Commission|The value of the items with commission.|Sum of 'Convvaluesecond'|_Same as Items with commission_|
 
 |Calculated metric|Description|Calculation approach|
