@@ -50,3 +50,8 @@
 |visitoruid|Unique visitor token to identify and correlate visitor actions. Based on a cookie with 6 months lifespan. Note: this is PII.|5b303fgcda39e8.46766248|
 |linkscanningstype| The type of source used when creating the link. |URL |
 |linkscanningsource| Depending on _linkscanningtype_, a URL,ISRC,UPC or bandsintown reference |https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC?si=bdn7MR-zS7K3w-LdKiZR2g | 
+|linkscanningstype| The type of source used when creating the link. |URL |
+|convusdvalue | The value of 'convvalue' converted to USD |9.99|
+|convusdvaluesecond | The value of 'convvaluesecond' converted to USD |0.99|
+|orgid |ID of the organisation which the board and link belongs to |cf5d408c-633d-416a-9df7-3af93b5dc1f5|
+|orgname |Name of the organisation which the board and link belongs to |Lunarhub Records|
