@@ -35,8 +35,8 @@
 |eventvalue|N/A|N/A|
 |~~ip~~ [Deprecated]|~~The visitor's IP address.~~ Deprecated due to IP being PII.|N/A|
 |linkid|UUID of the visited link.|13591d85-bd99-469a-812d-4088d6320a91|
-|~~linkisrc~~ [Deprecated]|~~ISRC used as the source when scanning the link.~~ Replaced with _linkscanningsource_|~~USBSR0930647~~|
-|~~linkupc~~ [Deprecated]|~~UPC used as the source when scanning the link.~~ Replaced with _linkscanningsource_|~~884483917087~~|
+|~~linkisrc~~ [Deprecated]|~~ISRC used as the source when scanning the link.~~ Replaced with _linkscanningsource_ and _isrcs_|~~USBSR0930647~~|
+|~~linkupc~~ [Deprecated]|~~UPC used as the source when scanning the link.~~ Replaced with _linkscanningsource_ and _upcs_|~~884483917087~~|
 |linkurl|The URL of the link.|artist.lnk.to/album|
 |newsession|Indicates whether this pageview is the first pageview of the session (matching the actual visitortoken).|true, false|
 |os|The visitor's operating system.|iOS, Android, Windows 10, Windows 7|
@@ -53,5 +53,7 @@
 |linkscanningstype| The type of source used when creating the link. |URL |
 |convusdvalue | The value of 'convvalue' converted to USD |9.99|
 |convusdvaluesecond | The value of 'convvaluesecond' converted to USD |0.99|
-|orgid |ID of the organisation which the board and link belongs to |cf5d408c-633d-416a-9df7-3af93b5dc1f5|
-|orgname |Name of the organisation which the board and link belongs to |Lunarhub Records|
+|orgid |ID of the organisation which the board and link belongs to. |cf5d408c-633d-416a-9df7-3af93b5dc1f5|
+|orgname |Name of the organisation which the board and link belongs to. |Lunarhub Records|
+|isrc |For links associated with a track, the ISRC of the track. |USBSR0930647|
+|upcs |For links associated with an album, the UPC of the album.|884483917087|
