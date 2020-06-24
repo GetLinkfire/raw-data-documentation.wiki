@@ -54,9 +54,9 @@ Add the following policy to the client bucket to ensure Linkfire can deliver raw
 ```
 
 ## 3) Profit
-Let you Linkfire account manager or the security engineer you are working with that you have enabled versioning and the s3 bucket policy, and we will the test and ensure replication/delivery is fully enabled.
+Notify your Linkfire account manager or the security engineer that you are working with that you have enabled versioning and the s3 bucket policy, and we will the test and ensure replication/delivery is fully enabled.
 
 
 ## Questions
 
-If you have any questions, please reach out to [security@linkfire.com](mailto:security@linkfire.com). We also provide means to communicate this through a secure channel during implementation using [Keybase](https://keybase.io/linkfiresec). 
+If you have any questions, please reach out to [security@linkfire.com](mailto:security@linkfire.com). We also provide means to communicate through a secure channel during implementation using [Keybase](https://keybase.io/linkfiresec). 
