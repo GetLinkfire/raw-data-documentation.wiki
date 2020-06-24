@@ -22,7 +22,7 @@ aws s3api put-bucket-versioning \
 --versioning-configuration Status=Enabled
 ```
 
-## 2) Update S3 Policy on Client Bucket.
+## 2) Client - Update S3 Policy on Client Bucket.
 
 Add the following policy to the client bucket to ensure Linkfire can deliver raw data feeds to your destination s3 bucket.
 
