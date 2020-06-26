@@ -48,7 +48,6 @@
 |~~useragent~~ [Deprecated]|~~The visitor's full useragent.~~ Deprecated because it may represent PII and most use cases can be solved with other fields.|N/A|
 |visitortoken|Unique visitor token to identify and correlate visitor actions. Has a 10 minute lifetime.|70289507v161c9c3c759e2e534859b73|
 |visitoruid|Unique visitor token to identify and correlate visitor actions. Based on a cookie with 6 months lifespan. Note: this is PII.|5b303fgcda39e8.46766248|
-|linkscanningstype| The type of source used when creating the link. |URL |
 |linkscanningsource| Depending on _linkscanningtype_, a URL,ISRC,UPC or bandsintown reference |https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC?si=bdn7MR-zS7K3w-LdKiZR2g | 
 |linkscanningstype| The type of source used when creating the link. |URL |
 |convusdvalue | The value of 'convvalue' converted to USD |9.99|
