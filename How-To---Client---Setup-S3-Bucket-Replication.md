@@ -2,13 +2,13 @@
 
 ## Details
 
-### Source Account - Linkfire
-* Account ID: **`<SOURCEOWNERID>`**: ${linkfire-aws-account-id}
-* Bucket Name **`<SOURCEBUCKET>`**: ${linkfire-egress-client-bucket-name}
+### Source Account
+* Account ID: **`<SOURCEOWNERID>`**: ${source-aws-account-id}
+* Bucket Name **`<SOURCEBUCKET>`**: ${source-egress-client-bucket-name}
 
-### Destination Account - Client
-* Account ID: **`<DESTINATIONOWNERID>`**: ${client-aws-account-id}
-* Bucket Name **`<DESTINATIONBUCKET>`**: ${client-ingress-destination-bucket-name}
+### Destination Account
+* Account ID: **`<DESTINATIONOWNERID>`**: ${destination-aws-account-id}
+* Bucket Name **`<DESTINATIONBUCKET>`**: ${destination-ingress-bucket-name}
 
 *⚠️ The above details will be shared between the client and Linkfire through a secure channel.*
 
