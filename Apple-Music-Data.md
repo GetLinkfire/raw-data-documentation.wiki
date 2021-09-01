@@ -64,21 +64,4 @@ ProductName| Name of the Product played in AM||
 ProductType| Type of the Product played in AM||
 
 ### Apple Music Grouping Rules
-Metric/Aggregation|Aggregation type|Condition
----|---|---
-Streams / link total|Sum of ‘Totalplays’|where Groupinglabel='by_Link_total'|
-Direct streams / link total|Sum of ‘Playsintended’|where Groupinglabel='by_Link'|
-Indirect streams / link total|Sum of ‘Playsother’|where Groupinglabel='by_Link'|
-Streams by product|Sum of ‘Totalplays’|where Groupinglabel='by_Product' grouped by ‘Productname’|
-Streams by country|Sum of ‘Totalplays’|where Groupinglabel='by_Country' grouped by ‘Country’|
-Direct streams by country|Sum of ‘Playsintended’|where Groupinglabel='by_Country' grouped by ‘Country’|
-Indirect streams by country|Sum of ‘Playsother’|where Groupinglabel='by_Country' grouped by ‘Country’|
-Streams by city|Sum of ‘Totalplays’|where Groupinglabel='by_City' grouped by ‘Country, City’|
-Direct streams by city|Sum of ‘Playsintended’|where Groupinglabel='by_City' grouped by ‘Country, City’|
-Indirect streams by city|Sum of ‘Playsother’|where Groupinglabel='by_City' grouped by ‘Country, City’|
-Streams by channel|Sum of ‘Totalplays’|where Groupedby='ChannelId,FlagIntended,LinkId' grouped by ‘Channelid’|
-Direct streams by channel|Sum of ‘Playsintended’|where Groupedby='ChannelId,FlagIntended,LinkId' grouped by ‘Channelid’|
-Indirect streams by channel|Sum of ‘Playsother’|where Groupedby='ChannelId,FlagIntended,LinkId' grouped by ‘Channelid’|
-Streams by activity id|Sum of ‘Totalplays’|where Groupedby='ActivityId,ChannelId,FlagIntended,LinkId' grouped by ‘Channelid, Activityid’|
-Direct streams by activity id|Sum of ‘Playsintended’|where Groupedby='ActivityId,ChannelId,FlagIntended,LinkId' grouped by ‘Channelid, Activityid’|
-Indirect streams by activity id|Sum of ‘Playsother’|where Groupedby='ActivityId,ChannelId,FlagIntended,LinkId' grouped by ‘Channelid, Activityid’|
+_There was a mistake in this section. To avoid further confusion, we removed it and will replace it with a corrected version soon._
