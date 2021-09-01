@@ -43,7 +43,7 @@ ChannelId|UUID of the marketing channel used by the marketer.|d8b8bb4f-4c47-11e6
 ChannelName|The name of the marketing channel used by the marketer when promoting the link.|Instagram, YouTube Description, F
 ChannelType|The category of the marketing channel used by the marketer when promoting the link.|Owned, Paid, Original|
 City|Name of visitor's city as decoded from IP using Maxmind GeoIP.|Copenhagen|
-Country| Two letter code of visitor's country as decoded from IP using Maxmind GeoIP.|Denmark|
+Country| Two letter code of visitor's country as decoded from IP using Maxmind GeoIP.|DK|
 CountryCity|`Country`:`City`| "DK:Copenhagen"
 Date|The UTC date | "2020-12-24"
 FlagIntended| Indicating if a direct or indirect product was played | True
