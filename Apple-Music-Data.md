@@ -8,7 +8,7 @@ To allow insights as detailed as possible with above restrictions, Apple and Lin
 
 > _Example: a country-wide number is given although we already have numbers for cities, because some cities' visitors might be less than 10 and not appear on city-detail level, but are still counted on country level_.
 
-Technically speaking, Linkfire receives Apple Music data as result of a `grouping sets` operation.
+Technically speaking, Linkfire receives Apple Music data as result of a `grouping sets` operation. This implies that
 
 For each row the `date` and the `GroupedBy` field together describe which dimensions were grouped an counted by. `GroupedBy` lists combinations of the fields         
 * `LinkId`
@@ -20,6 +20,8 @@ For each row the `date` and the `GroupedBy` field together describe which dimens
 * `FlagIntended`
 
 Other dimensions are not listed in this field, because their values are derived from the listed ones.
+
+This implies that a regular `group_by` and `sum` operation on the whole table will not give sensible results. Instead, if you want to group by `X,Y,Z`, you'd need to filter for all rows `WHERE GroupedBy = "X,Y,Z"`. The result will then be a regular table with disjoint rows, that you can do further groupings on, e.g. by date.
 
 Dimensions that are _rolled up_, i.e. not part of the grouping, have the value `__ALL_ITEMS__`.
 
