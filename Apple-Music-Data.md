@@ -64,6 +64,3 @@ ProductArtist| Name of the Artist of the item played in AM |"Elvis Presley"|
 ProductId| AM Product Id of the item played||
 ProductName| Name of the Product played in AM||
 ProductType| Type of the Product played in AM||
-
-### Apple Music Grouping Rules
-_There was a mistake in this section. To avoid further confusion, we removed it and will replace it with a corrected version soon._
