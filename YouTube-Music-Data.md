@@ -1,5 +1,5 @@
 
-In order to protect user privacy, Linkfire does not receive event-by-event data for YouTube Music, and only events that an be grouped together in more than 50 are made visible. More details on our general documentation of YouTube Music data in linkfire can be found in our [help center article.](https://help.linkfire.com/hc/en-us/articles/360017023900-YouTube-and-YouTube-Music-streaming-insights).
+In order to protect user privacy, Linkfire does not receive event-by-event data for YouTube Music, and only events that an be grouped together in more than 50 are made visible. More details on our general documentation of YouTube Music data in linkfire can be found in our [help center article](https://help.linkfire.com/hc/en-us/articles/360017023900-YouTube-and-YouTube-Music-streaming-insights).
 
 Note - the fields we pass along are based on the ones we receive from YouTube. We do not remove any fields. 
 
