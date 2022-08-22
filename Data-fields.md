@@ -56,3 +56,7 @@
 |orgname |Name of the organisation which the board and link belongs to. |Lunarhub Records|
 |isrc |For links associated with a track, the ISRC of the track. |USBSR0930647|
 |upcs |For links associated with an album, the UPC of the album.|884483917087|
+|convaction |Action taken on the merchant/service by the user.|Play, Purchase, PreSave, Add to playlist|
+|eventblocktype |The type of block an action took place on (Bio links only)|ExternalLinks, SocialLinks, Videos, Images|
+|eventbuttontext |The custom text added to a Bio link button.|Visit my store here|
+|artistexternalid |Artist ID provided by label (if applicable)|123456789|
