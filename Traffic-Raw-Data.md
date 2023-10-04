@@ -1,3 +1,56 @@
+# Traffic Raw Data
+
+This report provides data at the highest possible granularity about the performance of a link, including details on its traffic (visits, clickthroughs, video plays, etc) and conversions driven by the link at one of our partners, such as tracked streams, purchasing a ticket at Ticketmaster or subscribing to an Apple Music plan. ***Please note that this report does not cover YouTube and Apple Music streams. Due to anonymization processes, YouTube and Apple Music streams have a different format. Separate reports for these cases are also available.***
+
+We already process this data to generate visualizations and insights on our platform. However, despite the platform providing in-depth and ready-to-use analysis,
+the untreated data has several potential applications. That's why we offer the possibility of sending this data in its raw state.
+
+The reports is available on a daily, weekly or monthly basis, depending only on the client's needs.
+
+## Types of action
+
+In this report there are three different types of records that are defined in the field "type":
+    
+1. "pageview"
+
+Represents a visit to the link. It contains information about the visitor (location, referrer, device, etc.) and about the link itself.
+
+2. "event"
+
+Represents an action performed within the link page. 
+
+3. "conversion"
+
+Represents a conversion from one of our partners with one of our links as the referrer.
+
+***Please be aware that the conversion data available at the delivery time might be incomplete. Depending on the partner, there may be delays in confirming the conversion, and therefore it is possible that validated conversions will not be added to the report.***
+
+## Best practices for processing and analyzing the data.
+
+As mentioned above, the report has three different types of data, each with specific details that must be taken into account during processing and analysis:
+
+1. "pageview"
+
+This type is very straightforward, one "pageview" record = one visit to the link. 
+
+An interesting point to note are the fields "visitortoken" and "visitoruid" (used in all three types of records). Both of these fields serve as unique identifiers for users. 
+However, "visitortoken" has a lifespan of 10 minutes, while "visitoruid" lasts for 6 months. These fields can be valuable for matching reports from other sources and for identifying both unique and returning visitors."
+
+2. "event"
+
+These actions may or may not have been initiated by the user, so it is essential to distinguish how the events were triggered. This can be achieved through the "eventaction" field:
+
++ eventaction = "manual" -> The user manually clicked on the item that triggered the action;
++ eventaction = "play" -> The user manually clicked on a video to watch it;
++ eventaction = "d2s" or "fallback-redirect" -> The user was automatically redirected (should not count as active clickthrough).
+
+
+3. "conversion"
+
+A conversion record may represent multiple actions with varying meanings carried out at one of our partner sites, from streams to purchases. 
+A good start is to use the "convsource" field, which specifies the source of the conversion, such as "applemusic", "spotify", "ticketmaster", etc. To filter specific items we can use the fields "convcategory", "convdescription" and "convaction".
+
+## Fields 
 
 |Field Name|Description|Example|
 |---|---|---|
@@ -28,7 +81,7 @@
 |countrycode|ISO 3166-1 alpha-2 country code of the visitor.|DK|
 |created|UTC timestamp for the action in ISO8601 format.|2019-01-07 23:59:45.084|
 |device|The type of device used by the visitor.|mobile, desktop, tablet|
-|eventaction|The type of action taken by the visitor.|manual, d2s, original, single|
+|eventaction|The type of action taken by the visitor.|manual, d2s, play|
 |eventcategory|The context in which the visitor's action happened.|service, widget, player|
 |eventcategorytype|The type of the item on which the visitor performed an action.|play, goto, download|
 |eventlabel|The name of the item on which the visitor performed an action.|applemusic, spotify, deezer|
@@ -49,12 +102,12 @@
 |visitortoken|Unique visitor token to identify and correlate visitor actions. Has a 10 minute lifetime.|70289507v161c9c3c759e2e534859b73|
 |visitoruid|Unique visitor token to identify and correlate visitor actions. Based on a cookie with 6 months lifespan. Note: this is PII.|5b303fgcda39e8.46766248|
 |linkscanningsource| Depending on _linkscanningtype_, a URL,ISRC,UPC or bandsintown reference |https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC?si=bdn7MR-zS7K3w-LdKiZR2g | 
-|linkscanningstype| The type of source used when creating the link. |URL |
+|linkscanningtype| The type of source used when creating the link. |URL |
 |convusdvalue | The value of 'convvalue' converted to USD |9.99|
 |convusdvaluesecond | The value of 'convvaluesecond' converted to USD |0.99|
 |orgid |ID of the organisation which the board and link belongs to. |cf5d408c-633d-416a-9df7-3af93b5dc1f5|
 |orgname |Name of the organisation which the board and link belongs to. |Lunarhub Records|
-|isrc |For links associated with a track, the ISRC of the track. |USBSR0930647|
+|isrcs |For links associated with a track, the ISRC of the track. |USBSR0930647|
 |upcs |For links associated with an album, the UPC of the album.|884483917087|
 |convaction |Action taken on the merchant/service by the user.|Play, Purchase, PreSave, Add to playlist|
 |eventblocktype |The type of block an action took place on (Bio links only)|ExternalLinks, SocialLinks, Videos, Images|
