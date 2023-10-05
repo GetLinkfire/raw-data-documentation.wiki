@@ -23,7 +23,7 @@ Represents an action performed within the link page.
 
 Represents a conversion from one of our partners with one of our links as the referrer.
 
-***Please be aware that the conversion data available at the delivery time might be incomplete. Depending on the partner, there may be delays in confirming the conversion, and therefore it is possible that validated conversions will not be added to the report.***
+***Please be aware that the conversion data available at the delivery time might be incomplete. Depending on the partner, we can receive conversions up to 60 days after the fact, and therefore, depending on the delivery cadence, it is possible that validated conversions will not be added to the report.***
 
 ## Best practices for processing and analyzing the data.
 

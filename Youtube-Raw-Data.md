@@ -1,9 +1,15 @@
+# Youtube Streaming Raw Data
 
-In order to protect user privacy, Linkfire does not receive event-by-event data for YouTube Music, and only events that an be grouped together in more than 50 are made visible. More details on our general documentation of YouTube Music data in linkfire can be found in our [help center article](https://help.linkfire.com/hc/en-us/articles/360017023900-YouTube-and-YouTube-Music-streaming-insights).
+In order to protect user privacy, Linkfire does not receive event-by-event data for YouTube Music, and only events that can be grouped together in more than 50 are made visible. As report format for this data differs from the traffic raw data we need to send it separately. 
+
+Data will be grouped by  all categorical fields, and if the group does not reach the 50 threshold it will be anonymized by changing the values of the fields ActivityId, CountryCode and UserType to "_ROLLED_UP". Please note that the "_ROLLED_UP" group will contain the sum of all anonymized data, meaning that it can have more then 50 records.
+
+Youtube treaming Raw Data will cover conversions that might be "Track Play" or "Track plays of 30+ seconds". For more details on our general documentation of YouTube Music data in linkfire can be found in our [help center article](https://help.linkfire.com/hc/en-us/articles/360017023900-YouTube-and-YouTube-Music-streaming-insights).
+
+### Fields
 
 Note - the fields we pass along are based on the ones we receive from YouTube. We do not remove any fields. 
 
-### Fields
 Data|Description|Example
 ---|---|---
 ActivityId|Activity ID (string) added by the marketer to the link. Max 50 characters.|ADVERTISING, button, FB|
