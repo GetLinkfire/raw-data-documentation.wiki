@@ -4,7 +4,7 @@
 In order to protect user privacy, Linkfire does not receive event-by-event data for Apple Music, and only events that an be grouped together in more than 10 are made visible. As report format for this data differs from the traffic raw data we need to send it separately. More details on our general documentation of Apple Music data in linkfire, 
 e.g. our [help center article](https://help.linkfire.com/hc/en-us/articles/360010330159-Apple-Music-Streaming-Insights).
 
-### Dimensions and Groups
+## Dimensions and Groups
 
 To allow insights as detailed as possible with above restrictions, Apple and Linkfire make use of non-disjoint sets describing the data, meaning any event can be counted multiple times. 
 
@@ -28,15 +28,15 @@ This implies that a regular `group_by` and `sum` operation on the whole table wi
 Dimensions that are _rolled up_, i.e. not part of the grouping, have the value `__ALL_ITEMS__`.
 
 
-### Metrics
+## Metrics
 The metrics are `LFEntries` and `Plays`, measuring how many events took place that share the same values for the dimensions.
 
-### Beware: 
+## Beware: 
 * Other than linkfire raw data, each row describes a larger set of events that share the same dimensional values 
 * The metrics for grouping sets that have a hierarchical ordering do rarely add up. 
 > _Example: the number of plays for a country (`GroupedBy` includes Country and not City) is usually higher than the sum of plays for all  Cities (`Groupedby` includes both)._ 
 
-### Fields
+## Fields
 Data|Description|Example
 ---|---|---
 ActivityId|Activity ID (string) added by the marketer to the link. Max 50 characters.|eveningpromotion, giveaway|
