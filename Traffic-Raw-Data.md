@@ -11,15 +11,15 @@ The reports is available on a daily, weekly or monthly basis, depending only on 
 
 In this report there are three different types of records that are defined in the field "type":
     
-1. "pageview"
+1. ***"pageview"***
 
 Represents a visit to the link. It contains information about the visitor (location, referrer, device, etc.) and about the link itself.
 
-2. "event"
+2. ***"event"***
 
 Represents an action performed within the link page. 
 
-3. "conversion"
+3. ***"conversion"***
 
 Represents a conversion from one of our partners with one of our links as the referrer.
 
@@ -29,14 +29,14 @@ Represents a conversion from one of our partners with one of our links as the re
 
 As mentioned above, the report has three different types of data, each with specific details that must be taken into account during processing and analysis:
 
-1. "pageview"
+1. ***"pageview"***
 
 This type is very straightforward, one "pageview" record = one visit to the link. 
 
 An interesting point to note are the fields "visitortoken" and "visitoruid" (used in all three types of records). Both of these fields serve as unique identifiers for users. 
 However, "visitortoken" has a lifespan of 10 minutes, while "visitoruid" lasts for 6 months. These fields can be valuable for matching reports from other sources and for identifying both unique and returning visitors."
 
-2. "event"
+2. ***"event"***
 
 These actions may or may not have been initiated by the user, so it is essential to distinguish how the events were triggered. This can be achieved through the "eventaction" field:
 
@@ -45,7 +45,7 @@ These actions may or may not have been initiated by the user, so it is essential
 + eventaction = "d2s" or "fallback-redirect" -> The user was automatically redirected (should not count as active clickthrough).
 
 
-3. "conversion"
+3. ***"conversion"***
 
 A conversion record may represent multiple actions with varying meanings carried out at one of our partner sites, from streams to purchases. 
 A good start is to use the "convsource" field, which specifies the source of the conversion, such as "applemusic", "spotify", "ticketmaster", etc. To filter specific items we can use the fields "convcategory", "convdescription" and "convaction".
