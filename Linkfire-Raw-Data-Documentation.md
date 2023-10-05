@@ -1,5 +1,3 @@
-# Linkfire Raw Data Documentation
-
 1. [Traffic Raw Data](https://github.com/GetLinkfire/raw-data/wiki/Traffic-Raw-Data)
 2. [Apple Raw Data](https://github.com/GetLinkfire/raw-data/wiki/Apple-Raw-Data)
 3. [Youtube Raw Data](https://github.com/GetLinkfire/raw-data/wiki/Youtube-Raw-Data)
