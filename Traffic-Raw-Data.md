@@ -2,10 +2,9 @@
 
 This report provides data at the highest possible granularity about the performance of a link, including details on its traffic (visits, clickthroughs, video plays, etc) and conversions driven by the link at one of our partners, such as tracked streams, purchasing a ticket at Ticketmaster or subscribing to an Apple Music plan. ***Please note that this report does not cover YouTube and Apple Music streams. Due to anonymization processes, YouTube and Apple Music streams have a different format. Separate reports for these cases are also available.***
 
-We already process this data to generate visualizations and insights on our platform. However, despite the platform providing in-depth and ready-to-use analysis,
-the untreated data has several potential applications. That's why we offer the possibility of sending this data in its raw state.
+Linkfire already process this data to generate visualizations and insights on our platform. However, despite the platform providing in-depth and ready-to-use analysis, the untreated data has several potential applications. For this reason, Linkfire offer the option of receiving data in its raw state.
 
-The reports is available on a daily, weekly or monthly basis, depending only on the client's needs.
+The reports are available on a daily, weekly or monthly basis, depending only on the client’s needs.
 
 ## Types of action
 
