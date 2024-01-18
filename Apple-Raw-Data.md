@@ -25,11 +25,13 @@ Other dimensions are not listed in this field, because their values are derived 
 
 This implies that a regular `group_by` and `sum` operation on the whole table will not give sensible results. Instead, if you want to group by `X,Y,Z`, you'd need to filter for all rows `WHERE GroupedBy = "X,Y,Z"`. The result will then be a regular table with disjoint rows, that you can do further groupings on, e.g. by date.
 
+> _Example: To find the total number of plays per link, you must first filter "GroupingLabel" = "by_Link_total" and "Period" = "Daily"._ 
+
 Dimensions that are _rolled up_, i.e. not part of the grouping, have the value `__ALL_ITEMS__`.
 
 
 ## Metrics
-The metrics are `LFEntries` and `Plays`, measuring how many events took place that share the same values for the dimensions.
+The metrics are `Adds`, `Plays` and `LFEntries`, measuring how many events took place that share the same values for the dimensions.
 
 ## Beware: 
 * Other than linkfire raw data, each row describes a larger set of events that share the same dimensional values 
@@ -41,28 +43,30 @@ Data|Description|Example
 ---|---|---
 ActivityId|Activity ID (string) added by the marketer to the link. Max 50 characters.|eveningpromotion, giveaway|
 BoardId|UUID of the board the visited link is in.|a1c50793-2c2a-4809-ae23-3204a4584cad|
-BoardName|Title of the board | My Board|
-ChannelCode|Two letter code for the channel used | FB, EM
 ChannelId|UUID of the marketing channel used by the marketer.|d8b8bb4f-4c47-11e6-9fd0-066c3e7a8751|
 ChannelName|The name of the marketing channel used by the marketer when promoting the link.|Instagram, YouTube Description, F
 ChannelType|The category of the marketing channel used by the marketer when promoting the link.|Owned, Paid, Original|
 City|Name of visitor's city as decoded from IP using Maxmind GeoIP.|Copenhagen|
+ConvAction|Action performed.| Play |
 Country| Two letter code of visitor's country as decoded from IP using Maxmind GeoIP.|DK|
 CountryCity|`Country`:`City`| "DK:Copenhagen"
-Date|The UTC date | "2020-12-24"
+StartOfPeriod |The UTC start period date | "2020-12-24"
 FlagIntended| Indicating if a direct or indirect product was played | True
-GroupedBy| list of original dimension that was grouped by | "Linkid, Intended, Channelid, Productid"
-GroupingLabel|Short name for "GroupedBy" | "by_Link",·
+Period| Total period that the row covers |"Daily"
 LFEntries| [metric] Number of entries from linkfire registered by AM | |
 LinkId|UUID of the visited link.|13591d85-bd99-469a-812d-4088d6320a91|
+Plays| [metric] count of plays in AM | 758 |
+Adds| [metric] count of add to library  in AM | 50 |
+ProductId| AM Product Id of the item played||
+ProductArtist| Name of the Artist of the item played in AM |"Elvis Presley"|
+ProductName| Name of the Product played in AM||
+ProductType| Type of the Product played in AM||
+BoardName | Title of the board|My Board|
+LinkUrl| The URL of the link.|artist.lnk.to/album|
 LinkIsrc| ISRCs of the item played [A bug. To be changed to: ISRC of the link content] |['~~USBSR0930647~~'] |
 LinkScanningSource| Depending on _linkscanningtype_, a URL,ISRC,UPC or bandsintown reference |https://open.spotify.com/track/
 LinkScanningType|The type of source used when creating the link. |URL |
-LinkTitle| Title of the link| "Check My New Song" |
-Linkupc| [currently not populated] UPC of the link content ||
-LinkUrl| The URL of the link.|artist.lnk.to/album|
-Plays| [metric] count of plays in AM | 758 |
-ProductArtist| Name of the Artist of the item played in AM |"Elvis Presley"|
-ProductId| AM Product Id of the item played||
-ProductName| Name of the Product played in AM||
-ProductType| Type of the Product played in AM||
+OrganisationId |ID of the organisation which the board and link belongs to. |cf5d408c-633d-416a-9df7-3af93b5dc1f5|
+GroupedBy| list of original dimension that was grouped by | "Linkid, Intended, Channelid, Productid"
+GroupingLabel|Short name for "GroupedBy" | "by_Link",·
+
