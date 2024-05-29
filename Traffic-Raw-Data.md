@@ -50,7 +50,7 @@ A conversion record may represent multiple actions with varying meanings carried
 A good start is to use the "convsource" field, which specifies the source of the conversion, such as "applemusic", "spotify", "ticketmaster", etc. To filter specific items we can use the fields "convcategory", "convdescription" and "convaction".
 
 ## Examples
-![Alt text](images/standard.jpg?raw=true "Optional Title")
+![Alt text](images/standard.jpg)
 
 ## Fields 
 
