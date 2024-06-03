@@ -65,7 +65,7 @@ Below visuals show different record types with type = "event". The condition und
 <img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/presave.jpg?raw=true" width="50%"/>
 
 #### Events from old biolink pages(deprecated)
-<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/biolink_old.jpg?raw=true" width="75%"/>
+<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/biolink_old.jpg?raw=true" width="100%"/>
 
 ## Fields 
 
