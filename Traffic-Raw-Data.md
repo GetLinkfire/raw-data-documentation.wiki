@@ -59,7 +59,7 @@ Below visuals show different record types with type = "event". The condition und
 <img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/biolink.jpg?raw=true" width="100%"/>
 
 #### Events from podcast links
-<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/podcast.jpg?raw=true" width="100%"/>
+<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/podcasts.jpg?raw=true" width="100%"/>
 
 #### Events from presave links
 <img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/presave.jpg?raw=true" width="50%"/>
