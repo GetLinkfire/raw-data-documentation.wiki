@@ -53,7 +53,7 @@ A good start is to use the "convsource" field, which specifies the source of the
 Below visuals show different record types with type = "event". The condition under each image shows the specific filtering that gives the action on the image.
 
 #### Events from release/playlist links
-<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/release_playlist.jpg?raw=true" width="50%"/>
+<img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/release_playlist.jpg?raw=true" width="75%"/>
 
 #### Events from biolinks
 <img src="https://github.com/GetLinkfire/raw-data-documentation/blob/PRODENG-1456_add_images/images/biolink.jpg?raw=true" width="100%"/>
