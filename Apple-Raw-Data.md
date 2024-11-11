@@ -4,6 +4,21 @@
 In order to protect user privacy, Linkfire does not receive event-by-event data for Apple Music, and only events that an be grouped together in more than 10 are made visible. As report format for this data differs from the traffic raw data we need to send it separately. More details on our general documentation of Apple Music data in linkfire, 
 e.g. our [help center article](https://help.linkfire.com/hc/en-us/articles/360010330159-Apple-Music-Streaming-Insights).
 
+## Daily, Weekly, and Monthly Reports
+
+When 10 or more Apple Music users have taken the same action (e.g. streamed one of your releases) within a reporting period (daily, weekly, and/or monthly), it will be reported. 
+
+The delivery details are as follows:
+```
+Daily: At the end of every day(day x): we deliver daily report for the day x-1, x-2, x-3, x-4
+Weekly: At the end of every Friday(day x), Saturday(day x+1), Sunday(day x+2), Monday(day x+3): we deliver weekly report for period (x-7 to x)
+Monthly: At the end of every 1st, 2nd, 3rd, and 4th of the month, we deliver a monthly report that covers the previous month.
+```
+
+We deliver data for the same date and period multiple times, and each one is a cumulative update over the previous file.
+
+
+
 ## Dimensions and Groups
 
 To allow insights as detailed as possible with above restrictions, Apple and Linkfire make use of non-disjoint sets describing the data, meaning any event can be counted multiple times. 
