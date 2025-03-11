@@ -17,6 +17,18 @@ Monthly: At the end of every 1st, 2nd, 3rd, and 4th of the month, we deliver a m
 
 We deliver data for the same date and period multiple times, and each one is a cumulative update over the previous file.
 
+## Folder Structure
+![AppleMusic_Folder_Structure](https://github.com/user-attachments/assets/f9453729-61b3-457d-b101-c0af14e91eb5)
+
+The format of the files is:
+
+- `{optional_prefix}/year={year}/month={month}/day={day}/applemusic_{daily|weekly|monthly}_{play|addtolibrary}.csv.gz`
+
+An example file would be:
+
+- `/year=2021/month=08/day=03/applemusic_daily_play.csv.gz`
+
+If/when Linkfire receives an updated Daily Add to library data from Apple for 2021/08/03, the old file will be replaced at the same location. This update works cumulatively, meaning that the new file would have all the data that the old data has and any new data, if there is any. We receive data for a day over multiple day and this ensures that Linkfire will deliver raw data as soon as it is processed instead of with delay.
 
 
 ## Dimensions and Groups
