@@ -97,3 +97,6 @@ OrganisationId |ID of the organisation which the board and link belongs to. |cf5
 GroupedBy| list of original dimension that was grouped by | "Linkid, Intended, Channelid, Productid"
 GroupingLabel|Short name for "GroupedBy" | "by_Link",·
 
+## Notes
+- Weekly periods are from **Friday to Friday**, so all the dates in the weekly files would correspond to a Friday. For example, it is not possible to send a weekly file from Tuesday to Tuesday. This means that StartOfPeriod for weekly files will always correspond to a Friday.
+- Monthly periods are from the **1st of the month to 1st of the month**, so all the dates in the monthly files are the 1st day of the related month. For example, it is not possible to send a monthly file from the 15th to 15th .This means that StartOfPeriod for monthly files will always correspond to a 1st of a month.
