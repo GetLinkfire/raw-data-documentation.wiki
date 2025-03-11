@@ -12,7 +12,10 @@ Youtube treaming Raw Data will cover conversions that might be "Track Play" or "
 The format of the files is:
 
 - `{optional_prefix}/year={year}/month={month}/day={day}/youtubemusic_daily_play.csv.gz`
+
 An example file would be:
+
+- `/year=2021/month=08/day=03/youtubemusic_daily_play.csv.gz`
 
 ### Fields
 
