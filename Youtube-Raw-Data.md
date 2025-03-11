@@ -6,6 +6,14 @@ Data will be grouped by  all categorical fields, and if the group does not reach
 
 Youtube treaming Raw Data will cover conversions that might be "Track Play" or "Track plays of 30+ seconds". For more details on our general documentation of YouTube Music data in linkfire can be found in our [help center article](https://help.linkfire.com/hc/en-us/articles/360017023900-YouTube-and-YouTube-Music-streaming-insights).
 
+### Folder Structure
+![Youtubemusic Folder Structure](https://github.com/user-attachments/assets/119463a3-2680-4b85-af25-9383d746c265)
+
+The format of the files is:
+
+- `{optional_prefix}/year={year}/month={month}/day={day}/youtubemusic_daily_play.csv.gz`
+An example file would be:
+
 ### Fields
 
 Note - the fields we pass along are based on the ones we receive from YouTube. We do not remove any fields. 
